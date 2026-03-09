@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\logma\\QUASARNew\\TestReportes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\inventoryreporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\inventoryreporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\entryreportmodernslate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\entryreportmodernslate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\entryreportboldaero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\entryreportboldaero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\releasereporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\releasereporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\components\\boldaerocomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\components\\boldaerocomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\components\\modernslatecomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\components\\modernslatecomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\templates\\styles\\themes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\templates\\styles\\themes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\datasources\\fakedatasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\datasources\\fakedatasource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|c:\\users\\logma\\quasarnew\\testreportes\\testreportes\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5BC875-69AC-4B85-9B5B-14B9BA8DF8E5}|TestReportes\\TestReportes.csproj|solutionrelative:testreportes\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 587,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryReportTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\InventoryReportTemplate.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\InventoryReportTemplate.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\InventoryReportTemplate.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\InventoryReportTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:32:17.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntryReportModernSlate.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\EntryReportModernSlate.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\EntryReportModernSlate.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\EntryReportModernSlate.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\EntryReportModernSlate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:30:40.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EntryReportBoldAero.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\EntryReportBoldAero.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\EntryReportBoldAero.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\EntryReportBoldAero.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\EntryReportBoldAero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:29:22.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReleaseReportTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\ReleaseReportTemplate.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\ReleaseReportTemplate.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\ReleaseReportTemplate.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\ReleaseReportTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:26:41.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BoldAeroComponents.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Components\\BoldAeroComponents.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\Components\\BoldAeroComponents.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Components\\BoldAeroComponents.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\Components\\BoldAeroComponents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:22:55.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ModernSlateComponents.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Components\\ModernSlateComponents.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\Components\\ModernSlateComponents.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Components\\ModernSlateComponents.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\Components\\ModernSlateComponents.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:21:20.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Themes.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Styles\\Themes.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Templates\\Styles\\Themes.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Templates\\Styles\\Themes.cs",
+              "RelativeToolTip": "TestReportes\\Templates\\Styles\\Themes.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:18:59.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Program.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Program.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Program.cs",
+              "RelativeToolTip": "TestReportes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:04:00.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FakeDataSource.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\DataSources\\FakeDataSource.cs",
+              "RelativeDocumentMoniker": "TestReportes\\DataSources\\FakeDataSource.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\DataSources\\FakeDataSource.cs",
+              "RelativeToolTip": "TestReportes\\DataSources\\FakeDataSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUCAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:15:26.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "TestReportes\\Models\\Models.cs",
+              "ToolTip": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\Models\\Models.cs",
+              "RelativeToolTip": "TestReportes\\Models\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:12:00.123Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 856,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

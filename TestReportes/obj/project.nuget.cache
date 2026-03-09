@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lZyuAxaD860=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\logma\\QUASARNew\\TestReportes\\TestReportes\\TestReportes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\logma\\.nuget\\packages\\questpdf\\2026.2.1\\questpdf.2026.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}
